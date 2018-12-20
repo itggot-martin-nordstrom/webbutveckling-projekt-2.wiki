@@ -11,6 +11,8 @@
 * Applicera _yield_ på min HTML. 
 * Arbeta med flera olika saker istället för endast en.
 
+
+
 # 6 december, 2018
 ## Vad har jag gjort?
 * Kommit på olika förslag och idéer till projekt.
