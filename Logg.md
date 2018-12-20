@@ -1,3 +1,16 @@
+# 20 december, 2018
+## Vad har jag gjort?
+* Arbetat med hemsidan.
+* Skapat en sidebar och stylat den.
+## Vad gick bra?
+* Det gick relativt snabbt att skapa en sidebar.
+## Vilka hinder stötte jag på?
+* Jag spenderade för mycket tid på min sidebar och har inte skapat de övriga sidorna än. 
+## Vad ska jag göra nästa gång?
+* Förhoppningsvis skapa fler sidor i HTML.
+* Applicera _yield_ på min HTML. 
+* Arbeta med flera olika saker istället för endast en.
+
 # 6 december, 2018
 ## Vad har jag gjort?
 * Kommit på olika förslag och idéer till projekt.
