@@ -1,3 +1,18 @@
+# 10 januari, 2019
+## Vad har jag gjort?
+* Fulländat min sidebar.
+* Skapat en ny hemsida och länkat med yield. 
+* Lagt in ett tidigare projekt i min hero på den nya sidan.
+## Vad gick bra?
+* Det var kul att fortsätta skapa och jobba med webbutveckling.
+## Vilka hinder stötte jag på?
+* Jag spenderade för mycket tid på att komma in i tänket igen.
+* Jag har inte skapat fler sidor än den första.  
+## Vad ska jag göra nästa gång? 
+* Förhoppningsvis skriva fler sidor och komma närmare en sista produkt. 
+* Arbeta mer utifrån mina skisser för att skapa de olika sidorna.
+* Om jag har ork, testa de olika sakerna och koncepten jag har för de olika sidorna i simplare former som grunder för fortsatt arbete.
+
 # 20 december, 2018
 ## Vad har jag gjort?
 * Arbetat med hemsidan.
