@@ -1,3 +1,17 @@
+# 17 januari, 2019
+## Vad har jag gjort?
+* Hjälp många andra med lite blandade problem.
+* Fortsatte bygga ut home.html efter mina skisser. 
+* Lagt till simpel @media på home.html.
+## Vad gick bra?
+* Min hemsida börjar likna mina skisser mer och mer.
+## Vilka hinder stötte jag på?
+* Det tog lång tid eftersom jag hjälpte många andra. 
+* Arbetet som jag gjorde gick långsammare att skapa än jag hade räknat med.
+* Jag har inte skapat fler sidor.
+## Vad ska jag göra nästa gång? 
+* Måste skriva fler sidor och komma närmare en sista produkt. 
+
 # 10 januari, 2019
 ## Vad har jag gjort?
 * Fulländat min sidebar.
