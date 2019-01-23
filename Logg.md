@@ -1,3 +1,22 @@
+# 23 januari, 2019
+## Vad har jag gjort?
+* Skapat två nya sidor och länkat dem
+* Skapat .scss-filer till dem
+* Fixat de flesta @media på sidorna
+* Färdigställt vissa idéer utefter skisser
+* Hittat lämpliga bilder till sidorna
+## Vad gick bra?
+* Hemsidan är egentligen färdig, d.v.s tillräckligt med innehåll samt varierat innehåll
+* Idéerna jag skissat samt idéerna jag har haft i huvudet har fungerat bra ihop
+* Jag har varit väldigt produktiv
+## Vilka hinder stötte jag på?
+* img från html betedde sig aldrig riktigt som jag ville att den skulle göra. Letade online samt kom med egna lösningar som att utgå från antingen height eller width tillsammans med overflow:hidden
+* 3D-effekter, flippande kort där jag arbetade utifrån en redan fungerande version, samtidigt som jag försökte lära mig de olika parametrarnas roll.
+## Vad ska jag göra nästa gång? 
+* Skriva den viktigaste sidan, get-here.html
+* Förhoppningsvis involvera JavaScript på ett eller annat sätt i någon sida.
+* Förhoppningsvis avsluta projektet
+
 # 17 januari, 2019
 ## Vad har jag gjort?
 * Hjälp många andra med lite blandade problem.
