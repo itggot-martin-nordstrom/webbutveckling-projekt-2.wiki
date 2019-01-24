@@ -1,3 +1,19 @@
+# 24 januari, 2019
+## Vad har jag gjort?
+* Skapat get-here.html
+* Lagt till JS för get-here samt mellan home.html och get-here.html
+* JS som kommer ihåg sökord i inputs
+* Lärt mig hur localStorage funkar till viss del i JS
+## Vad gick bra?
+* Jag har kunnat implementera sakerna jag ville göra sedan senast
+* Jag har fått utlopp för idéerna jag haft i huvudet 
+## Vilka hinder stötte jag på?
+* Inte skissat idéerna innan jag implementerade dem. 
+* Det var lite svårt att lära sig localStorage till JS så David fick hjälpa till med olika selectorer samt vad som var vad i min kod.
+## Vad ska jag göra nästa gång?
+* Göra färdigt get-here.html.
+* Byta ut all lorem-text mot faktisk text med innehåll.
+
 # 23 januari, 2019
 ## Vad har jag gjort?
 * Skapat två nya sidor och länkat dem
