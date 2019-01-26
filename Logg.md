@@ -1,3 +1,18 @@
+# 26 januari, 2019
+## Vad har jag gjort?
+* Färdigställt alla olika sidor (nästan).
+* Fixat alla @media-widths som har varit nödvändiga för responsivitet mellan plattformar.
+* Utökat min JS för att funka på flera ställen.
+* Bytt ut all Lorem Ipsum text på hemsidan mot passande text.
+* Lagt till små effekter på korten på see&do.html.
+## Vad gick bra?
+* Det var relativt enkelt att ändra @media-widths så att de fungerade på ett bra sätt.
+## Vilka hinder stötte jag på?
+* Det var svårt att komma på saker att skriva istället för Lorem text.
+* Min JS krånglade och lösningen jag har lagt in är med största sannolikhet inte optimal.
+## Vad ska jag göra nästa gång?
+* Redigera en bild i PS och använda den på hemsidan.
+
 # 24 januari, 2019
 ## Vad har jag gjort?
 * Skapat get-here.html
